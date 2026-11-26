@@ -1,0 +1,12 @@
+-- Left commented out: dino-mcp creates the same indexes and relies on them, so a rollback of this
+-- migration must not drop them from under it.
+-- DROP INDEX IF EXISTS public.form_data_form_schema_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_updated_at_idx;
+-- DROP INDEX IF EXISTS public.form_data_area_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_location_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_organization_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_project_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_case_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_form_status_ref_id_idx;
+-- DROP INDEX IF EXISTS public.form_data_user_data_ref_id_idx;
+-- DROP INDEX IF EXISTS public.report_data_report_schema_ref_id_idx;
