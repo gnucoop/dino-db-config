@@ -295,6 +295,7 @@ select_permissions:
         - data
         - _rev
         - updated_at
+        - inserted_at
         - area_ref_id
         - case_ref_id
         - form_schema_ref_id
