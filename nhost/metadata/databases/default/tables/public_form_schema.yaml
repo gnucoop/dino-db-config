@@ -70,6 +70,7 @@ insert_permissions:
         - _attachments
         - is_deleted
         - visibility
+        - archived
         - form_schema_deps_ref_id
         - form_status_ref_id
         - form_schema_metrics
@@ -94,6 +95,7 @@ select_permissions:
         - schema
         - updated_at
         - visibility
+        - archived
       filter:
         visibility:
           _eq: 1
@@ -109,6 +111,7 @@ select_permissions:
         - form_status_ref_id
         - schema
         - visibility
+        - archived
         - icon
         - label
         - name
@@ -131,6 +134,7 @@ select_permissions:
         - form_status_ref_id
         - schema
         - visibility
+        - archived
         - icon
         - label
         - name
@@ -178,6 +182,7 @@ update_permissions:
         - form_status_ref_id
         - schema
         - visibility
+        - archived
         - icon
         - label
         - name
